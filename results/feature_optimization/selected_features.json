@@ -1,0 +1,41 @@
+{
+  "optimized_candidate": "shap_top3",
+  "optimized_features": [
+    "montant",
+    "data_volume",
+    "regularity"
+  ],
+  "removed_vs_paper_nine": [
+    "frequence_rech",
+    "revenue",
+    "arpu_segment",
+    "frequence",
+    "on_net",
+    "off_net"
+  ],
+  "baseline_features": [
+    "montant",
+    "frequence_rech",
+    "revenue",
+    "arpu_segment",
+    "frequence",
+    "data_volume",
+    "on_net",
+    "regularity",
+    "off_net"
+  ],
+  "rule": {
+    "margin_pr_auc": 0.002,
+    "margin_f1": 0.005,
+    "description": "(fixed before looking at results; uses CV validation folds of the DEV set only):\n  A subset is acceptable if its mean PAIRED difference to the 9-feature baseline over the same 5 folds satisfies\n      d(PR-AUC) >= -MARGIN_PR   and   d(F1) >= -MARGIN_F1        (MARGIN_PR=0.002, MARGIN_F1=0.005)\n  Among acceptable subsets choose the one with the fewest features; ties -> higher mean PR-AUC.\n  Fewer features are never assumed to be better: a subset that is not acceptable is rejected.\nThe holdout is evaluated exactly once, at the end, for the final configuration."
+  },
+  "finalists": {
+    "baseline_9": "baseline_9",
+    "boruta_10": "boruta_10",
+    "permutation_guided": "perm_top3",
+    "shap_guided": "shap_top3",
+    "removal_guided": "drop2_montant+arpu_segment",
+    "optimized": "shap_top3"
+  },
+  "consensus_note": "Ranking-based winners use the mean rank over the 5 training-fold rankings"
+}

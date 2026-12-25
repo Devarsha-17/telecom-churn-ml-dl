@@ -1,0 +1,70 @@
+{
+  "true_positive": {
+    "row": {
+      "tenure": 4.0,
+      "montant": null,
+      "frequence_rech": null,
+      "revenue": null,
+      "arpu_segment": null,
+      "frequence": null,
+      "data_volume": null,
+      "on_net": null,
+      "orange": null,
+      "tigo": null,
+      "regularity": 1.0
+    },
+    "actual": 1,
+    "predicted_proba": 0.914142026891814
+  },
+  "true_negative": {
+    "row": {
+      "tenure": 7.0,
+      "montant": 25169.0,
+      "frequence_rech": 45.0,
+      "revenue": 23762.0,
+      "arpu_segment": 7921.0,
+      "frequence": 43.0,
+      "data_volume": 0.0,
+      "on_net": 887.0,
+      "orange": 660.0,
+      "tigo": 6.0,
+      "regularity": 62.0
+    },
+    "actual": 0,
+    "predicted_proba": 0.0011152502238011468
+  },
+  "false_positive": {
+    "row": {
+      "tenure": 7.0,
+      "montant": 5800.0,
+      "frequence_rech": 8.0,
+      "revenue": 6295.0,
+      "arpu_segment": 2098.0,
+      "frequence": 9.0,
+      "data_volume": null,
+      "on_net": 340.0,
+      "orange": 7.0,
+      "tigo": 9.0,
+      "regularity": 1.0
+    },
+    "actual": 0,
+    "predicted_proba": 0.9301758224982409
+  },
+  "false_negative": {
+    "row": {
+      "tenure": 7.0,
+      "montant": 1000.0,
+      "frequence_rech": 2.0,
+      "revenue": 1006.0,
+      "arpu_segment": 335.0,
+      "frequence": 3.0,
+      "data_volume": 0.0,
+      "on_net": 3.0,
+      "orange": 3.0,
+      "tigo": null,
+      "regularity": 59.0
+    },
+    "actual": 1,
+    "predicted_proba": 0.0016922398224293682
+  }
+}

@@ -1,0 +1,5 @@
+rule,description,non_null,missing_pct,mean,std,min,max
+impute_then_sum (shown as min_count=1 proxy; true values need imputation),"Impute tigo/orange separately (train folds only), then off_net = tigo + orange",1293772,39.94,108.27,230.29,0.0,22161.0
+sum_min_count1,off_net = tigo + orange before imputation; NaN only if both are NaN,1293772,39.94,108.27,230.29,0.0,22161.0
+strict,off_net = tigo + orange before imputation; NaN if either is NaN,829060,61.51,152.4,272.63,0.0,22161.0
+paper Table 3 (after imputation),reference only,2154048,0.0,87.58,181.74,0.0,22161.0

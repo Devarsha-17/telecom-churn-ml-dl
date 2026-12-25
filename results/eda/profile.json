@@ -1,0 +1,116 @@
+{
+  "fingerprint": {
+    "file_name": "1793700138393_Train.csv",
+    "size_bytes": 259026777,
+    "sha256": "15d3438d098bea4dc107ba77c81e364705527845f24d7adcbc332e1e33c8777d"
+  },
+  "n_rows": 2154048,
+  "n_columns": 19,
+  "columns_original": [
+    "user_id",
+    "REGION",
+    "TENURE",
+    "MONTANT",
+    "FREQUENCE_RECH",
+    "REVENUE",
+    "ARPU_SEGMENT",
+    "FREQUENCE",
+    "DATA_VOLUME",
+    "ON_NET",
+    "ORANGE",
+    "TIGO",
+    "ZONE1",
+    "ZONE2",
+    "MRG",
+    "REGULARITY",
+    "TOP_PACK",
+    "FREQ_TOP_PACK",
+    "CHURN"
+  ],
+  "predictors_excl_id": [
+    "REGION",
+    "TENURE",
+    "MONTANT",
+    "FREQUENCE_RECH",
+    "REVENUE",
+    "ARPU_SEGMENT",
+    "FREQUENCE",
+    "DATA_VOLUME",
+    "ON_NET",
+    "ORANGE",
+    "TIGO",
+    "ZONE1",
+    "ZONE2",
+    "MRG",
+    "REGULARITY",
+    "TOP_PACK",
+    "FREQ_TOP_PACK"
+  ],
+  "cleaning_report": {
+    "columns_in": 19,
+    "dropped": [
+      "zone1",
+      "zone2",
+      "mrg",
+      "user_id",
+      "region",
+      "top_pack",
+      "freq_top_pack"
+    ],
+    "not_present": [],
+    "id_column_removed": true,
+    "tenure_order": [
+      "D 3-6 month",
+      "E 6-9 month",
+      "F 9-12 month",
+      "G 12-15 month",
+      "H 15-18 month",
+      "I 18-21 month",
+      "J 21-24 month",
+      "K > 24 month"
+    ],
+    "features_after_cleaning": [
+      "tenure",
+      "montant",
+      "frequence_rech",
+      "revenue",
+      "arpu_segment",
+      "frequence",
+      "data_volume",
+      "on_net",
+      "orange",
+      "tigo",
+      "regularity"
+    ],
+    "n_features_after_cleaning": 11,
+    "target": "churn",
+    "rows": 2154048
+  },
+  "churn_counts": {
+    "no_churn": 1750062,
+    "churn": 403986
+  },
+  "churn_rate": 0.1875473527052322,
+  "duplicates": {
+    "exact_duplicate_rows_all_columns": 0,
+    "duplicate_user_ids": 0,
+    "duplicate_rows_excluding_user_id": 644107,
+    "duplicate_rows_after_paper_cleaning_extra_copies": 686050,
+    "rows_in_duplicate_groups_after_cleaning": 710571,
+    "duplicate_groups_after_cleaning": 21122,
+    "duplicate_groups_with_conflicting_labels": 3399,
+    "duplicate_rows_that_are_all_usage_missing": 512828,
+    "note": "No exact duplicates exist because user_id is unique. After removing the identifier, many rows share identical (mostly all-missing) feature vectors. The paper does not deduplicate (it keeps 2,154,048 rows), so neither do we; this is reported for transparency."
+  },
+  "split_check": {
+    "train_rows": 1292428,
+    "test_rows": 861620,
+    "train_churn": 242391,
+    "test_churn": 161595,
+    "matches_paper": true
+  },
+  "all_usage_missing_rows": 512927,
+  "total_missing_cells_raw": 14380032,
+  "memory_raw_gb": 0.355,
+  "profile_seconds": 11.3
+}

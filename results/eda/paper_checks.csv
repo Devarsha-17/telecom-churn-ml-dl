@@ -1,0 +1,24 @@
+check,paper,actual,status,note
+Number of records,"2,154,048","2,154,048",match,
+Predictor variables (excl. user_id and churn),17,17,match,CSV has 19 columns in total
+Churn / no-churn counts,"403,986 / 1,750,062","403,986 / 1,750,062",match,
+All 7 columns the paper removes exist in the CSV,7,7,match,all present
+zone1 / zone2 missing > 90%,> 90%,92.1% / 93.6%,match,
+MRG has a single unique value,1,1,match,value = ['NO']
+top_pack cardinality,140,140,match,
+Features retained after cleaning,11,11,match,"tenure, montant, frequence_rech, revenue, arpu_segment, frequence, data_volume, on_net, orange, tigo, regularity"
+Features after off_net = tigo + orange,10,10,match,
+Features after Boruta-RF,9,-,pending,Boruta stage not run yet
+Stratified 60:40 split (seed 42) sizes,"1,292,428 / 861,620","1,292,428 / 861,620",match,
+Churn counts in train / test (paper Fig. 3),"242,391 / 161,595","242,391 / 161,595",match,"sklearn train_test_split(stratify=y, random_state=42) on row index"
+regularity mean / std vs paper Table 3 (no missing values),28.04 / 22.29,28.04 / 22.29,match,Strong evidence that the uploaded CSV is the paper's dataset
+max(montant) raw observed vs paper Table 3,470000,470000,match,Table 3 is post-imputation; the observed raw max should equal it
+max(frequence_rech) raw observed vs paper Table 3,133,133,match,Table 3 is post-imputation; the observed raw max should equal it
+max(revenue) raw observed vs paper Table 3,532177,532177,match,Table 3 is post-imputation; the observed raw max should equal it
+max(arpu_segment) raw observed vs paper Table 3,177392,177392,match,Table 3 is post-imputation; the observed raw max should equal it
+max(frequence) raw observed vs paper Table 3,91,91,match,Table 3 is post-imputation; the observed raw max should equal it
+max(data_volume) raw observed vs paper Table 3,1823866,1823866,match,Table 3 is post-imputation; the observed raw max should equal it
+max(on_net) raw observed vs paper Table 3,50899,50809,differs,Paper Table 3 lists 50899 but its own Table 6 lists 50809 (SMOTE data); likely a typo in Table 3
+max(regularity) raw observed vs paper Table 3,62,62,match,Table 3 is post-imputation; the observed raw max should equal it
+max(off_net) raw observed vs paper Table 3,22161,22161,match,Table 3 is post-imputation; the observed raw max should equal it
+Post-imputation means/stds vs Table 3,see Table 3,-,pending,Needs the imputation stage

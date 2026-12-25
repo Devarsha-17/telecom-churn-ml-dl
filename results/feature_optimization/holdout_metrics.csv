@@ -1,0 +1,4 @@
+config,n_features,features,accuracy,precision,recall,f1,roc_auc,pr_auc,tn,fp,fn,tp,train_seconds,predict_seconds
+baseline_9,9,"[""montant"", ""frequence_rech"", ""revenue"", ""arpu_segment"", ""frequence"", ""data_volume"", ""on_net"", ""regularity"", ""off_net""]",0.852425,0.589219953130231,0.7038123167155426,0.641438376966531,0.8965468727899405,0.6345795678148639,28817,3681,2222,5280,16.09,0.438
+boruta_10,10,"[""tenure"", ""montant"", ""frequence_rech"", ""revenue"", ""arpu_segment"", ""frequence"", ""data_volume"", ""on_net"", ""regularity"", ""off_net""]",0.85275,0.5899352823030574,0.7047454012263397,0.6422497570456754,0.8966520060976538,0.634764734378166,28823,3675,2215,5287,16.55,0.442
+optimized,3,"[""montant"", ""data_volume"", ""regularity""]",0.848375,0.5763143919277748,0.7232737936550253,0.6414848968493232,0.8956682632595285,0.6332095276039933,28509,3989,2076,5426,12.8,0.415

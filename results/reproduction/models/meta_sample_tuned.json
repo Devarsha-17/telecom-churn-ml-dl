@@ -1,0 +1,91 @@
+{
+  "data_file": "cleaned_sample_200000.parquet",
+  "is_sample": true,
+  "n_train": 120000,
+  "n_test": 80000,
+  "smote": {
+    "n_before_smote": 120000,
+    "n_after_smote": 146242
+  },
+  "features": [
+    "montant",
+    "frequence_rech",
+    "revenue",
+    "arpu_segment",
+    "frequence",
+    "data_volume",
+    "on_net",
+    "regularity",
+    "off_net"
+  ],
+  "ensemble_weights": {
+    "xgboost": 2,
+    "catboost": 1,
+    "lightgbm": 3
+  },
+  "hyperparameters_mode": "tuned",
+  "params_used": {
+    "xgboost": {
+      "subsample": 0.8,
+      "reg_lambda": 1,
+      "reg_alpha": 0.1,
+      "n_estimators": 100,
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "gamma": 0,
+      "colsample_bytree": 0.8
+    },
+    "catboost": {
+      "random_strength": 1,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 5,
+      "iterations": 200,
+      "depth": 9,
+      "bagging_temperature": 0
+    },
+    "lightgbm": {
+      "subsample": 0.8,
+      "reg_lambda": 1,
+      "reg_alpha": 0,
+      "n_estimators": 200,
+      "min_split_gain": 0,
+      "max_depth": 9,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.8
+    }
+  },
+  "tuning": {
+    "xgboost": {
+      "best_cv_score": 0.6485851644760887,
+      "n_iter": 6,
+      "cv": 3,
+      "scoring": "f1",
+      "seconds": 33.5
+    },
+    "catboost": {
+      "best_cv_score": 0.6502899987103802,
+      "n_iter": 6,
+      "cv": 3,
+      "scoring": "f1",
+      "seconds": 86.4
+    },
+    "lightgbm": {
+      "best_cv_score": 0.6500720631717483,
+      "n_iter": 6,
+      "cv": 3,
+      "scoring": "f1",
+      "seconds": 29.0
+    }
+  },
+  "preprocessing_seconds": 11.0,
+  "test_churn_rate": 0.18755,
+  "paper_reference_metrics": {
+    "accuracy": 0.9644,
+    "precision": 0.9282,
+    "recall": 0.8782,
+    "f1": 0.9025,
+    "roc_auc": 0.9828,
+    "pr_auc": 0.9601
+  },
+  "note": "Paper reference metrics are shown for comparison only."
+}

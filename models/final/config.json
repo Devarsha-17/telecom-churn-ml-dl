@@ -1,0 +1,37 @@
+{
+  "optimized_features": [
+    "montant",
+    "data_volume",
+    "regularity"
+  ],
+  "baseline_features": [
+    "montant",
+    "frequence_rech",
+    "revenue",
+    "arpu_segment",
+    "frequence",
+    "data_volume",
+    "on_net",
+    "regularity",
+    "off_net"
+  ],
+  "preprocessor_input": [
+    "tenure",
+    "montant",
+    "frequence_rech",
+    "revenue",
+    "arpu_segment",
+    "frequence",
+    "data_volume",
+    "on_net",
+    "orange",
+    "tigo",
+    "regularity"
+  ],
+  "scope": "200k stratified sample (development set), see results",
+  "ensemble_weights": {
+    "xgboost": 2,
+    "catboost": 1,
+    "lightgbm": 3
+  }
+}

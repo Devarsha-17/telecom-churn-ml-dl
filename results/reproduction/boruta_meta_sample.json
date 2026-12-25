@@ -1,0 +1,62 @@
+{
+  "data_file": "cleaned_sample_200000.parquet",
+  "is_sample": true,
+  "n_train": 120000,
+  "n_test_untouched": 80000,
+  "boruta_settings": {
+    "n_estimators": 100,
+    "perc": 90,
+    "alpha": 0.05,
+    "max_iter": 100,
+    "random_state": 42
+  },
+  "rf_max_depth": 7,
+  "rf_max_depth_note": "not stated in paper; assumption for tractability",
+  "features_input": [
+    "tenure",
+    "montant",
+    "frequence_rech",
+    "revenue",
+    "arpu_segment",
+    "frequence",
+    "data_volume",
+    "on_net",
+    "regularity",
+    "off_net"
+  ],
+  "selected": [
+    "arpu_segment",
+    "data_volume",
+    "frequence",
+    "frequence_rech",
+    "montant",
+    "off_net",
+    "on_net",
+    "regularity",
+    "revenue",
+    "tenure"
+  ],
+  "tentative": [],
+  "rejected": [],
+  "paper_nine": [
+    "arpu_segment",
+    "data_volume",
+    "frequence",
+    "frequence_rech",
+    "montant",
+    "off_net",
+    "on_net",
+    "regularity",
+    "revenue"
+  ],
+  "same_as_paper": false,
+  "missing_vs_paper": [],
+  "extra_vs_paper": [
+    "tenure"
+  ],
+  "n_iterations_run": null,
+  "boruta_seconds": 109.6,
+  "preprocessing_seconds": 13.78,
+  "imputer_iterations": 20,
+  "note": "Selection fitted on the training partition only (paper selected before splitting)."
+}

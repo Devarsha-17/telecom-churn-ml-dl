@@ -1,0 +1,11 @@
+feature,ranking,decision,selected,in_paper_nine
+tenure,1,confirmed,True,False
+montant,1,confirmed,True,True
+frequence_rech,1,confirmed,True,True
+revenue,1,confirmed,True,True
+arpu_segment,1,confirmed,True,True
+frequence,1,confirmed,True,True
+data_volume,1,confirmed,True,True
+on_net,1,confirmed,True,True
+regularity,1,confirmed,True,True
+off_net,1,confirmed,True,True

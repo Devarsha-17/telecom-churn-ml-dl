@@ -1,0 +1,6 @@
+margin_pr,margin_f1,selected,n_features,pr_auc
+0.0,0.0,drop2_montant+arpu_segment,7,0.6409
+0.001,0.0025,shap_top3,3,0.64
+0.002,0.005,shap_top3,3,0.64
+0.005,0.01,shap_top2,2,0.6368
+0.01,0.02,shap_top2,2,0.6368

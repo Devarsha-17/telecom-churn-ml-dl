@@ -1,0 +1,5 @@
+rf_max_depth,perc,seed,selected_n,tentative,rejected,tenure_selected,matches_paper_nine,seconds,status
+5,90,42,10.0,[],[],True,False,68.0,completed
+7,100,42,10.0,[],[],True,False,91.0,completed
+7,90,7,10.0,[],[],True,False,89.0,completed
+None (unlimited),90,42,,,,,,,not completed: too slow on 1 CPU

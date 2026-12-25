@@ -1,0 +1,6 @@
+stage,columns,note
+Raw CSV,19.0,user_id + 17 predictors + CHURN
+Remove user_id (identifier),18.0,18 columns
+"Paper drops (zone1, zone2, mrg, region, top_pack, freq_top_pack)",12.0,11 features + CHURN
+off_net = tigo + orange,11.0,10 features + CHURN (computed per fold)
+Boruta-RF (paper reports 9),,pending: Boruta stage

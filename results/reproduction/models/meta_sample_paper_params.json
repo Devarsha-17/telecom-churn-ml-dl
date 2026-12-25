@@ -1,0 +1,40 @@
+{
+  "data_file": "cleaned_sample_200000.parquet",
+  "is_sample": true,
+  "n_train": 120000,
+  "n_test": 80000,
+  "smote": {
+    "n_before_smote": 120000,
+    "n_after_smote": 146242
+  },
+  "features": [
+    "montant",
+    "frequence_rech",
+    "revenue",
+    "arpu_segment",
+    "frequence",
+    "data_volume",
+    "on_net",
+    "regularity",
+    "off_net"
+  ],
+  "ensemble_weights": {
+    "xgboost": 2,
+    "catboost": 1,
+    "lightgbm": 3
+  },
+  "hyperparameters_mode": "paper_params",
+  "params_used": "paper Table 7",
+  "tuning": {},
+  "preprocessing_seconds": 11.2,
+  "test_churn_rate": 0.18755,
+  "paper_reference_metrics": {
+    "accuracy": 0.9644,
+    "precision": 0.9282,
+    "recall": 0.8782,
+    "f1": 0.9025,
+    "roc_auc": 0.9828,
+    "pr_auc": 0.9601
+  },
+  "note": "Paper reference metrics are shown for comparison only."
+}
